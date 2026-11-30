@@ -1,0 +1,4 @@
+minisha-cli
+*.o
+__pycache__/
+*.py[cod]
